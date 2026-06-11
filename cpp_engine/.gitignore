@@ -1,0 +1,26 @@
+# Build artifacts
+*.o
+*.a
+*.so
+natska_engine
+
+# Debug
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Profile-guided optimization
+*.gcno
+*.gcda
+
+# OS
+.DS_Store
+Thumbs.db
