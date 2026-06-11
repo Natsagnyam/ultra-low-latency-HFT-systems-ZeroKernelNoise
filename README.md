@@ -96,7 +96,7 @@ sudo ./natska_engine
 ```bash
 cd python_research
 pip install -r requirements.txt
-python signal_engine.py
+python3 signal_engine.py
 ```
 
 ---
@@ -160,7 +160,7 @@ This repository demonstrates the **full stack** required for modern systematic t
 
 20+ years building deterministic execution infrastructure: from power grid protection relays and medical ventilator PID loops to custom kernel-bypass NIC data planes and HFT engines. Expert at eliminating runtime abstractions to maximize raw execution velocity—from the wire-side packet ingress to the trading decision logic.
 
-- **Location:** London, UK / Open to relocation
+- **Location:** London, UK & NYC USA / Open to relocation
 - **Citizenship:** British & Mongolian (dual)
 - **Contact:** nanyam22@gmail.com | +44 7510 268289
 - **GitHub:** github.com/Natsagnyam
